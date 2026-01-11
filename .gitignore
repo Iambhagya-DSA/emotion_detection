@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Dataset (do not upload)
+dataset/
+*.csv
+*.zip
+
+# Environment
+.env
+venv/
+
